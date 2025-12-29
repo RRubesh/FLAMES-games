@@ -25,18 +25,5 @@ It uses a simple and interactive **Tkinter GUI** and is intended for learning an
 
 ---
 
-## 🛠️ Technologies Used
 
-- **Language:** Python 3  
-- **GUI Library:** Tkinter  
-
----
-
-## ▶️ How to Run
-
-1. Make sure Python 3 is installed  
-2. Clone or download this repository  
-3. Run the file:
-   ```bash
-   python flames_game.py
 
